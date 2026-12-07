@@ -18,6 +18,182 @@
       "index": 0,
       "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025/Latvia.JPG",
       "description": "Sēlija — regione storica della Lettonia (serie delle regioni storiche lettoni, 2016-2025)."
+    },
+    {
+      "country": "mc",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Monaco_resize540p.jpg"
+    },
+    {
+      "country": "ee",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Estonia_resize540p.jpg"
+    },
+    {
+      "country": "be",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Belgium_resize540p.jpg"
+    },
+    {
+      "country": "fi",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Finland_resize540p.jpg"
+    },
+    {
+      "country": "mt",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Malta_01_resize540p.jpg"
+    },
+    {
+      "country": "mt",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 1,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Malta_02_resize540p.jpg"
+    },
+    {
+      "country": "sk",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Slovakia_01_resize540p.jpg"
+    },
+    {
+      "country": "sk",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 1,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Slovakia_02_resize540p.jpg"
+    },
+    {
+      "country": "fr",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/France_02_resize540p.jpg"
+    },
+    {
+      "country": "fr",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 1,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/France_01_resize540p.jpg"
+    },
+    {
+      "country": "si",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Slovenia_resize540p.jpg"
+    },
+    {
+      "country": "pt",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Portugal_resize540p.jpg"
+    },
+    {
+      "country": "lu",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Luxembourg_02_resize540p.jpg"
+    },
+    {
+      "country": "lu",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 1,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Luxembourg_01_resize540p.jpg"
+    },
+    {
+      "country": "lt",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Lithuania_resize540p.jpg"
+    },
+    {
+      "country": "cy",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Cyprus_resize540p.jpg"
+    },
+    {
+      "country": "es",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Spain_01_resize540p.jpg"
+    },
+    {
+      "country": "es",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 1,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Spain_02_resize540p.jpg"
+    },
+    {
+      "country": "de",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Germany_02_resize540p.jpg"
+    },
+    {
+      "country": "de",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 1,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Germany_01_resize540p.jpg"
+    },
+    {
+      "country": "it",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 0,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Italy_02_resize540p.jpg"
+    },
+    {
+      "country": "it",
+      "year": 2026,
+      "denomination": "2euro",
+      "type": "commemorative",
+      "index": 1,
+      "url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Italy_01_resize540p.jpg"
     }
   ]
 }
